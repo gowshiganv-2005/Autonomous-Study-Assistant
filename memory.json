@@ -1,0 +1,99 @@
+{
+    "goal": "ai basics",
+    "syllabus": [
+        "Introduction to AI: Definition, History, Subfields, Applications, AI vs. ML vs. DL",
+        "Machine Learning Fundamentals: Types of ML (Supervised, Unsupervised, Reinforcement), Data Types, Feature Engineering Intro",
+        "Supervised Learning: Regression & Classification Concepts, Basic Algorithms (e.g., Linear/Logistic Regression high-level)",
+        "Unsupervised Learning: Clustering Concepts, Basic Algorithms (e.g., K-Means high-level)",
+        "Neural Networks & Deep Learning: Perceptron, Basic ANNs, Introduction to Deep Learning, Use Cases",
+        "AI in Action: Natural Language Processing (NLP) & Computer Vision (CV) Basics, Applications",
+        "Ethics, Bias & Future of AI: Societal Impact, Ethical Considerations, Current Trends, Future Outlook"
+    ],
+    "roadmap": [
+        {
+            "day": 1,
+            "topics": [
+                "Introduction to AI: Definition, History, Subfields, Applications, AI vs. ML vs. DL"
+            ],
+            "targets": [
+                "Understand the core definition of AI and its historical milestones.",
+                "Differentiate between AI, Machine Learning, and Deep Learning.",
+                "Identify major subfields of AI and common real-world applications."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 2,
+            "topics": [
+                "Machine Learning Fundamentals: Types of ML (Supervised, Unsupervised, Reinforcement), Data Types, Feature Engineering Intro"
+            ],
+            "targets": [
+                "Explain the three main types of Machine Learning (Supervised, Unsupervised, Reinforcement) with examples.",
+                "Recognize different types of data used in ML (numerical, categorical, etc.).",
+                "Understand the basic concept and importance of 'features' and 'feature engineering'."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 3,
+            "topics": [
+                "Supervised Learning: Regression & Classification Concepts, Basic Algorithms (e.g., Linear/Logistic Regression high-level)"
+            ],
+            "targets": [
+                "Differentiate between regression and classification tasks in supervised learning.",
+                "Grasp the high-level idea behind common algorithms like Linear Regression (for continuous output) and Logistic Regression (for binary classification).",
+                "Understand the goal of predicting an output based on labeled input data."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 4,
+            "topics": [
+                "Unsupervised Learning: Clustering Concepts, Basic Algorithms (e.g., K-Means high-level)"
+            ],
+            "targets": [
+                "Understand the concept of unsupervised learning and when it is used.",
+                "Explain the goal of clustering and how it differs from classification.",
+                "Grasp the basic idea of the K-Means clustering algorithm for grouping similar data points."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 5,
+            "topics": [
+                "Neural Networks & Deep Learning: Perceptron, Basic ANNs, Introduction to Deep Learning, Use Cases"
+            ],
+            "targets": [
+                "Understand the concept of a perceptron as a basic building block of neural networks.",
+                "Grasp the basic structure of a simple Artificial Neural Network (ANN) with layers.",
+                "Define Deep Learning and understand why 'deep' networks are powerful, identify common use cases."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 6,
+            "topics": [
+                "AI in Action: Natural Language Processing (NLP) & Computer Vision (CV) Basics, Applications"
+            ],
+            "targets": [
+                "Define Natural Language Processing (NLP) and its core tasks (e.g., text understanding, generation).",
+                "Define Computer Vision (CV) and its core tasks (e.g., image recognition, object detection).",
+                "Recognize common applications of NLP (chatbots, translation) and CV (facial recognition, self-driving cars)."
+            ],
+            "status": "completed"
+        },
+        {
+            "day": 7,
+            "topics": [
+                "Ethics, Bias & Future of AI: Societal Impact, Ethical Considerations, Current Trends, Future Outlook"
+            ],
+            "targets": [
+                "Identify key ethical concerns related to AI (e.g., privacy, accountability, job displacement).",
+                "Discuss the concept of bias in AI systems and its potential implications.",
+                "Recognize current and emerging trends in AI development and its potential future impact."
+            ],
+            "status": "completed"
+        }
+    ],
+    "history": []
+}
